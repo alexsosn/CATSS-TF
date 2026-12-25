@@ -8,6 +8,7 @@ title: 'CATSS-TF: CATSS Hebrew-Greek alignment materializers for Text-Fabric'
 authors:
   - family-names: Sosnovshchenko
     given-names: Oleksandr
+    orcid: "https://orcid.org/0009-0004-3846-8829"
 version: 0.1.0
 date-released: '2026-09-26'
 repository-code: https://github.com/alexsosn/CATSS-TF
